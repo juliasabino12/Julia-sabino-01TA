@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade</title>
+</head>
+<body>
+    <h1>Atividade</h1>
+    <h2>Como funciona a regra da cascata no CSS:</h2>
+    <p>A regra da cascata no CSS é um conceito que ajuda a decidir qual estilo vai ser aplicado a um elemento quando várias regras tentam modificar o mesmo atributo ou propriedade. A cascata organiza isso de maneira lógica, para que o navegador saiba qual estilo seguir quando há conflitos. Esse processo é baseado em três critérios principais: especificidade, origem do estilo e ordem das regras.
+     Quando duas regras têm a mesma especificidade e vêm da mesma origem, a regra que aparece por último no código será aplicada.
+    </p>
+    <hr>
+
+    <h2>O que é especificidade e qual a diferença entre a especificidade do seletor pela tag, seletor pela classe e seletor pelo id?</h2>
+    <p>A especificidade define qual regra de estilo é aplicada quando há conflitos. Ela funciona assim: seletores de tag (como p) têm a menor especificidade, classe (como .destaque) tem mais peso, e ID (como #principal) tem o maior peso.</p>
+    <hr>
+
+    <h2>Combinação de seletores:</h2>
+    <p>Combinação com espaço: Um seletor com espaço entre dois seletores indica que o estilo será aplicado a um elemento que está dentro de outro, independentemente de ser um filho direto ou não. Ou seja, qualquer elemento que seja descendente de um outro.</p>
+
+  <p>Combinação de filho direto: Quando usamos o símbolo >, estamos dizendo que queremos aplicar o estilo apenas ao filho direto de um elemento. Ou seja, somente os elementos que estão diretamente dentro de outro serão afetados, e não os netos ou elementos mais distantes.</p>
+
+  <p>Combinação de soma: O símbolo + é usado para selecionar um elemento que vem imediatamente após outro no mesmo nível hierárquico. Ou seja, o estilo será aplicado somente ao primeiro elemento de um tipo que aparece imediatamente depois de outro elemento específico.</p>
+  <hr>
+
+  <h2>Explicação das pseudo-classes:</h2>
+  <p>first-child: Seleciona o primeiro filho de um elemento. Ou seja, é aplicado ao primeiro elemento dentro de um elemento pai.</p>
+  <p>last-child: Seleciona o último filho de um elemento. Isso aplica o estilo ao último elemento dentro de um pai.</p>
+  <p>nth-child(n): Permite selecionar filhos específicos com base em um número ou fórmula (por exemplo, todos os filhos de posição ímpar ou par).</p>
+  <p>nth-of-type(n): Semelhante ao nth-child, mas seleciona o enésimo filho de um tipo específico de elemento. Ou seja, ele ignora outros tipos de elementos e se concentra apenas nos de um determinado tipo (como div, p, h1). ,m,m  m,k </p>
+  <hr>
+
+  <h2>Diferença entre display: inline e display: block</h2>
+
+  <h3>display: block</h3>
+  </p>
+  <p>Os elementos com display: block aceitam todas as propriedades de layout normalmente. É possível definir a largura (width) e a altura (height) livremente. Além disso, todas as margens (margin) e preenchimentos (padding), tanto horizontais quanto verticais, funcionam plenamente.
+  Você pode aplicar bordas, cores de fundo, sombreamento, alinhamento de texto (text-align) e outras propriedades visuais sem restrição.
+  Resumindo: elementos block têm total controle sobre dimensões, espaçamento e estilo visual.</p>
+
+  <h3>display: inline </h3>
+  <p>Elementos com display: inline ocupam apenas o espaço necessário para seu conteúdo, não iniciam uma nova linha e ficam ao lado de outros elementos inline, se houver espaço. No entanto, eles não aceitam width e height e possuem limitações em margin e padding verticais (top e bottom), que podem não ser aplicadas corretamente ou podem ter efeitos colaterais visuais. As margens e paddings horizontais (left e right) funcionam normalmente.</p>
+<hr>
+
+  <h2>Quais elementos são por padrão display inline e quais são display block?</h2>
+  <h3>Elementos com display: block por padrão</h3>
+  <p>Esses elementos iniciam em uma nova linha e ocupam toda a largura do elemento pai:</p>
+
+  <ul>
+    <li> div </li>
+    <li> p </li>
+    <li> h1 a h6</li>
+    <li>section</li>
+    <li>article</li>
+    <li>header</li>
+    <li>footer</li>
+    <li>main</li>
+    <li>nav</li>
+    <li>aside</li>
+    <li>form</li>
+    <li>legend</li>
+    <li>ul,ol (listas)</li>
+    <li>li (itens de lista)</li>
+    <li>table></li>
+    <li>hr</li>
+  </ul>
+
+  <h3>Elementos com display: inline por padrão</h3>
+  <p>Esses elementos não iniciam uma nova linha e ocupam apenas o espaço necessário ao conteúdo:</p>
+  <ul>
+  <li>span</li>
+  <li>a (quando usado sem display: block em CSS)</li>
+  <li>mark</li>
+  <li>small</li>
+
+  <hr>
+
+<h2>Função das propriedades CSS margin, padding e border, incluindo todas as formas possíveis de shorthand (com 1, 2, 3 e 4 valores), e o significado dos sufixos top, bottom, left, right, block e inline.</h2>
+
+<h3>1. Para que servem margin, padding e border</h3>
+<p> margin:
+ É o espaço externo de um elemento, ou seja, a distância entre ele e outros elementos ao seu redor. É como o “respiro” do lado de fora da borda.</p>
+<p>padding:
+ É o espaço interno entre o conteúdo do elemento e sua borda. Ele "empurra" o conteúdo para dentro, criando um espaço dentro do elemento, mas ainda dentro da borda.
+</p>
+ <p>border:
+ É a linha ou contorno que envolve o elemento. Ela aparece entre o padding e o margin, e pode ter cor, espessura e estilo definidos.</p>
+
+<h3>2. Shorthand (atalho) com 1, 2, 3 ou 4 valores:</h3>
+
+<p>Funciona com margin, padding e também com border-width, border-color,etc</p>
+<h4>1 valor:</h4>
+<p>Exemplo: margin: 10px;</p>
+<p>Aplica o mesmo valor para todos os lados (top, right, bottom, left).</p>
+
+<h4>2 valores:</h4>
+<p>Exemplo: padding: 10px 20px;</p>
+<p>Primeiro valor: top e bottom.</p>
+<p>Segundo valor: left e right</p>
+
+<h4>3 valores:</h4>
+<p>Exemplo: margin: 5px 10px 15px;</p>
+<p>Primeiro valor: top.</p>
+<p>Segundo valor: left e right.</p>
+<p>Terceiro valor: bottom.</p>
+
+<h4>4 valores:</h4>
+<p>Exemplo: padding: 5px 10px 15px 20px;</p>
+<p>Ordem dos lados: top, right, bottom, left (sentido horário).</p>
+
+<h3>3. Sufixos top, right, bottom, left:</h3>
+<p>Esses são usados para aplicar valores a lados específicos do elemento:</p>
+<p>margin-top, margin-right, margin-bottom, margin-left
+padding-top, padding-right, padding-bottom, padding-left
+border-top, border-right, border-bottom, border-left</p>
+
+<h3>4. Sufixos block e inline (CSS lógico):</h3>
+<p>Esses sufixos são usados para trabalhar com layouts que se adaptam à direção do texto (esquerda para direita ou direita para esquerda, por exemplo).</p>
+
+<p>block: refere-se à direção vertical do conteúdo.
+padding-block: aplica ao topo e à base (top e bottom).
+margin-block-start: aplica ao topo.
+margin-block-end: aplica à base (inferior).</p>
+
+<p>inline: refere-se à direção horizontal do texto.
+padding-inline: aplica à esquerda e à direita (left e right).
+margin-inline-start: aplica ao início da linha (esquerda em LTR, direita em RTL).
+margin-inline-end: aplica ao fim da linha.</p>
+<hr>
+
+<h3>Utilização da propriedade box-sizing: border-box</h3>
+<p>A propriedade box-sizing define como o navegador calcula o tamanho total de um elemento (width e height) em relação ao seu conteúdo, padding e borda.</p>
+
+<h4>1. Valor padrão:</h4>
+<p>  box-sizing: content-box
+Nesse modo, o width e o height se aplicam apenas ao conteúdo.
+O padding e a border são adicionados fora da largura e altura definidas.
+Resultado: o elemento pode acabar ficando maior do que o esperado.</p>
+
+<h4>2. Valor recomendado:</h4>
+<p> box-sizing: border-box
+Nesse modo, o width e o height incluem o conteúdo, padding e borda.
+O espaço interno do conteúdo se ajusta automaticamente.
+Resultado: o elemento mantém exatamente o tamanho definido.</p>
+
+<h4>3. Aplicação global recomendada:</h4>
+<p>É comum aplicar box-sizing: border-box a todos os elementos do site, para facilitar o controle do layout.</p>
+
+<style>
+  *{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color:hsl(340, 55%, 91%);
+
+  }
+</style>
+</body>
+</html>
